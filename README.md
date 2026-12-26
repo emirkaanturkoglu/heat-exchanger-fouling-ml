@@ -1,4 +1,5 @@
 # Counterflow Isı Değiştiricilerde Kirlenme (Fouling) Tahmini ve Bakım Optimizasyonu
+🔗 **Canlı Demo:** [Streamlit Uygulamasını Aç](https://heat-exchanger-fouling-ml-xtr8qzn9xdnwqzganknvd8.streamlit.app/)
 
 Rafineri ham petrol ön ısıtma (Crude Oil Preheat) ünitesindeki ters akışlı (counterflow) bir ısı değiştirici için **fizik tabanlı simülasyon ($\varepsilon$-NTU & Kern-Seaton)**, **XGBoost ile 14 günlük kirlenme tahmini** ve **enerji kaybı–temizlik maliyeti optimizasyonu** sunan uçtan uca makine öğrenmesi projesi.
 
